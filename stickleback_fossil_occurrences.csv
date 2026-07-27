@@ -1,0 +1,54 @@
+AGE_YR,BIN,BASIN,Gasterosteus,TAXON,DEP ENV,REFERENCE,Other references (e.g. age),Notes,fidelity,a.Gasterosteidae.INCLUSIVE,b.Gasterosteidae.STRINGENT,c.Gasterosteus.INCLUSIVE,d.Gasterosteus.STRINGENT,e.Atlantic.Gasterosteus.INCLUSIVE,f.Atlantic.Gasterosteus.STRINGENT
+23000000,,Pacific,F,Gasterosteidae,M,Nazarkin & Malyshkina (2012),Nazarkin (2016),"only a mention of Gasterosteidae remains; Holmsk Fm. referred to as Early Miocene in original source, but Nazarkin 2016 calls it upper Oligocene, so the Oligocene-Miocene boundary was used for the date",lo,T,F,F,F,F,F
+16000000,12,Pacific,F,Gasterosteidae,F,Bell and  Reynolds (2010),,consists only of spines,lo,T,T,T,F,F,F
+13800000,10,Pacific,T,Gasterosteus orientalis,M,Sytchevskaya and Gretchina (1981),,averaged Middle Miocene as no better date could be found for the Berezov Fm. of Kamchatka,lo,T,F,T,F,F,F
+13350000,10,Pacific,F,Gasterosteidae (c.f. G. aculeatus),M,Ohe & Kioke (1998),Miyajima et al. (2014),"was unable to obtain full text, but based on abstract and reference in Miyajima et al. 2014 there is articulated material",lo,T,T,T,F,F,F
+13150000,10,Pacific,T,G. aculeatus,M,Bell et al. (2009) ,,,hi,T,T,T,T,F,F
+11200000,10,Pacific,T,G. abnormis,M,Sytchevskaya and Gretchina (1981),Zubakov (1990),age reference from Nazarkin et al. 2013 foram biozones N13-N14,hi,T,T,T,T,F,F
+10450000,9,Pacific,T,G. doryssus,F,Bell et al. (1985 and many others),,,hi,T,T,T,T,F,F
+10000000,9,Pacific,T,G. aculeatus,M,Bell (1977) ,,,hi,T,T,T,T,F,F
+9900000,9,Pacific,T,G. kamoensis,M,Nazarkin et al. (2013),,,hi,T,T,T,T,F,F
+9800000,9,Pacific,F,Gasterosteidae,F,Bell (unpubl. data In Bell  1994),,,hi,T,T,F,F,F,F
+7050000,8,Pacific,F,Pungitius sp.,F,Rawlinson and Bell (1982) ,,average of ash-dated bed age bounds (7.2 to 6.9 mya),hi,T,T,F,F,F,F
+6289600,,Pacific,T,G. aculeatus,F,"David (1945), Bell (1973)","Eaton (1939), Link (2003), Crowell (1950)","originally described as a Pungitius haynesi, synonymized with G. aculeatus by Bell (1973); the material's precise position within the Ridge Basin Group uncertain, but probably either the middle mudstone member of the Piru Gorge sandstone or the Posey Shale based on lithology and the locality description in David. Either way, the age uncertainty for the Ridge group is higher than the stratigraphic uncertainty between those positions",lo,T,F,T,F,F,F
+4400000,7,Atlantic,F,Gasterosteus (Gastrosteops),F,Schtylko (1934),Gnibidenko (2007),date for Novaya Stanitsa assemblage from Gnibidenko (2007),lo,T,T,T,F,T,F
+3400000,6,Pacific,T,G. aculeatus,F,Wilson (1994),,,hi,T,T,T,T,F,F
+2400000,,Pacific,F,Pungitius nihowanensis,F,Liu & Wang 1974,,,hi,T,T,F,F,F,F
+2250000,5,Atlantic,T,G. aculeatus,F,Fredskild & R¿en (1982),Kj¾r et al. (2022),"material consists of a few scales and a broken spine, not figured; date from Kj¾r et al. (2022)",lo,T,T,T,F,T,F
+1700000,5,Pacific,T,G. aculeatus,F,Bell (1973b),,,hi,T,T,T,T,F,F
+1025000,,Pacific,F,Gasterosteidae,F,Casteel & Hutchison (1973),,midpoint of Irvingtonian age,hi,T,T,F,F,F,F
+600000,3,Atlantic,T,G. aculeatus,F,Bšhme (2010),,,hi,T,T,T,T,T,T
+318500,3,Atlantic,T,G. aculeatus,F,Schreve (2002) ,,,hi,T,T,T,T,T,T
+300000,3,Atlantic,T,G. aculeatus,F,Hammers ((2012),,,hi,T,T,T,T,T,T
+215000,3,Atlantic,T,G. aculeatus,F,Osborne and Shotton (1968) ,,,hi,T,T,T,T,T,T
+131000,,Pacific,T,G. aculeatus,F,Jefferson (1991) ,,"Garretson: UCMPV63012, ?Montezuma Formation",lo,T,F,T,F,F,F
+131000,,Pacific,T,G. aculeatus,F,Jefferson (1991) ,,"Northern Cove, Vallejo: UCMPV71003, Montezuma Formation",lo,T,F,T,F,F,F
+131000,,Pacific,T,G. aculeatus,?,Jefferson (1991) ,,"Bedford properties, Rancholabrean?",lo,T,F,T,F,F,F
+125000,,Pacific,T,G. aculeatus,M,Jefferson (1991) ,,"Naval Housing Unit, Harbor City, Los Angeles: LACM5587, Palos Verdes Sand Fm.",hi,T,T,T,T,F,F
+103000,2,Atlantic,T,G. aculeatus,F,Stringer (1977),,,hi,T,T,T,T,T,T
+100000,2,Pacific,T,G. aculeatus,F,Karrow et al. (1995),,,hi,T,T,T,T,F,F
+70850,,Pacific,T,G. aculeatus,F,Jefferson (1991) ,,"Lake Manix, east of Yermo, Rancholabrean: late Illinoian through Wisconsinan",hi,T,T,T,T,F,F
+48000,2,Atlantic,F,P. pungitius,F,Seymour (2004),,,hi,T,T,F,F,F,F
+42000,2,Atlantic,T,G. aculeatus,F,Coope et al. (1961),,,hi,T,T,T,T,T,T
+40000,2,Pacific,T,G. aculeatus,F,Wake and Roeder (2009),,,hi,T,T,T,T,F,F
+38000,2,Atlantic,T,G. aculeatus,F,Coope et al. (1997),,,hi,T,T,T,T,T,T
+36500,2,Atlantic,T,G. aculeatus,F,Morgan (1973),,,hi,T,T,T,T,T,T
+32000,2,Atlantic,T,G. aculeatus,M,Enghoff  (2012),,,hi,T,T,T,T,T,T
+30000,2,Pacific,T,G. a. williamsoni,F,Swift (1989),,,hi,T,T,T,T,F,F
+15000,2,Pacific,T,G. aculeatus,F,Jefferson (2003),,,hi,T,T,T,T,F,F
+14800,2,Atlantic,T,G. aculeatus,F/M,Laine et al. (2025),,,hi,T,T,T,T,T,T
+13150,2,Atlantic,F,Pungitius cf. P. pungitius,F,Karrow et al. (2007),Zubakov (1990),,hi,T,T,F,F,F,F
+12900,2,Atlantic,T,G. aculeatus,F/M,Kirch et al. (2021) Laine et al. (2025),,,hi,T,T,T,T,T,T
+12500,2,Atlantic,T,G. aculeatus,F,Wagner and Melles (2002),,,hi,T,T,T,T,T,T
+12210,,Pacific,T,G. aculeatus,,Jefferson (1991) ,,"Cool Water Coal Gasification Solid Waste Site, Daggett, Rancholabrean",hi,T,T,T,T,F,F
+12000,2,Pacific,T,G. aculeatus,F,Roeder (1985),,,hi,T,T,T,T,F,F
+10700,1,Atlantic,T,G. aculeatus,F/M,Laine et al. (2025),,,hi,T,T,T,T,T,T
+10300,1,Atlantic,T,G. aculeatus,F/M,Laine et al. (2025),,,hi,T,T,T,T,T,T
+10250,1,Atlantic,T,G. aculeatus,F,Harington (1977),,,hi,T,T,T,T,T,T
+9500,1,Atlantic,F,C. inconstans,F,Cvancara et al. (1971),,,hi,T,T,T,T,F,F
+9000,1,Atlantic,T,G. aculeatus,F,Fredskild (1983),,,hi,T,T,T,T,T,T
+6700,1,Atlantic,T,G. aculeatus,F,Fredskild(1985),,,hi,T,T,T,T,T,T
+6000,1,Atlantic,T,G. aculeatus,F,Bjork et al. (1994),,,hi,T,T,T,T,T,T
+5900,1,Atlantic,T,G. aculeatus,F,Teller  and Bardack (1975),,,hi,T,T,T,T,T,T
+2581,1,Atlantic,T,G. aculeatus,F,Gaemers  (1988),,,hi,T,T,T,T,T,T
+2580,1,Atlantic,F,P. pungitius,F,Gaemers (1988),,,hi,T,T,T,T,F,F
